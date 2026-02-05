@@ -1,0 +1,252 @@
+<div class="main-background">
+    <div class="home content-wrapper h-100">
+        <div class="container-fluid h-100">
+            <div class="row g-0 align-items-center h-100">
+                <!-- LEFT: Property Carousel with CTA -->
+                <div class="col-lg-6 hero-section d-flex flex-column justify-content-center" style="overflow: hidden;">
+                    <div class="w-100 text-center">
+                        <h2 class="badge mt-2 mb-4 bg-success text-white">Featured Properties</h2>
+                    </div>
+                    
+                    <div class="slider mx-auto carousel-wrapper" style="width: 92%; max-width: 900px;">
+                        <div id="propertyCarousel" class="carousel slide shadow position-relative" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <!-- Carousel Items -->
+                                <div class="carousel-item active" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Duplex Deluxe.png" class="img-fluid w-100"
+                                        alt="Duplex Deluxe House" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-2">
+                                        <h6>Duplex Deluxe</h6>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Duplex Premiere.png" class="img-fluid w-100"
+                                        alt="Duplex Deluxe House" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-2">
+                                        <h6>Duplex Premiere</h6>
+                                    </div>
+                                </div>
+
+
+                                <div class="carousel-item" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Triplex.png" class="img-fluid w-100"
+                                        alt="Triplex Center Unit" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-2">
+                                        <h6>Triplex Unit</h6>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Rowhouse Economic.png" class="img-fluid w-100"
+                                        alt="Economic Unit" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-2">
+                                        <h6>Economic Unit</h6>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Rowhouse Socialized.png" class="img-fluid w-100"
+                                        alt="Socialized Row Houses" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-2">
+                                        <h6>Socialized Row House</h6>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item" onclick="loadPage('listing')" style="cursor: pointer;">
+                                    <img src="assets/images/properties/Rowhouse Compound.png" class="img-fluid w-100"
+                                        alt="Compound Unit" style="max-height: 500px; object-fit: cover;">
+                                    <div class="carousel-overlay position-absolute bottom-0 start-0 bg-dark bg-opacity-50 text-white p-3">
+                                        <h6>Compound Unit</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CTA Box -->
+                            <div class="cta position-absolute bottom-0 end-0 bg-white bg-opacity-75 px-2 py-1 px-md-2 py-md-2 rounded m-2 m-md-2"
+                                style="z-index: 5; max-width: 240px;">
+                                <h6 class="text-muted text-center mb-1 mb-md-2 fs-6 d-none d-md-block">Find Your Dream Home</h6>
+                                <p class="text-muted text-center mb-0 d-block d-md-none" style="font-size: 0.8rem;">Find Your Dream Home</p>
+                                <p class="small text-muted mb-0 text-center d-none d-md-block">
+                                    <strong>Click Image To View Properties!</strong>
+                                </p>
+                                <p class="text-muted mb-0 text-center d-block d-md-none" style="font-size: 0.7rem;">
+                                    <strong>Click To View!</strong>
+                                </p>
+                            </div>
+
+                            <!-- Carousel Controls -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Guide Map -->
+                <div class="map col-lg-6 d-flex flex-column justify-content-center">
+                    <div class="guide-map-section w-100">
+                        <div class="text-center">
+                            <h2 class="badge mt-4 bg-success">Location Map</h2>
+                        </div>
+                        <div id="guideLocationCarousel" class="carousel slide position-relative" data-bs-ride="false" data-bs-interval="false">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe
+                                            src="https://www.google.com/maps/embed?pb=!1m22!1m8!1m3!1d124772.69881390824!2d121.1258018822071!3d13.83885697393762!3m2!1i1024!2i768!4f13.1!4m11!3e0!4m5!1s0x33bd6c47c81960ad%3A0xb202f8fcae4d8cc4!2sE2%2C%20Batangas!3m2!1d13.9487744!2d121.1417444!4m3!3m2!1d13.735082199999999!2d121.1763615!5e1!3m2!1sen!2sph!4v1747894606456!5m2!1sen!2sph"
+                                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe
+                                            src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d104961.86737458408!2d121.06677377841902!3d13.74778142168668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e0!4m5!1s0x33bd054889b5ba23%3A0xead1336cfef6785e!2sSM%20City%20Batangas%2C%20Brgy%2C%20M.Pastor%20Ave%2C%20Village%2C%20Batangas!3m2!1d13.755986799999999!2d121.06883029999999!4m3!3m2!1d13.735082199999999!2d121.1763615!5e1!3m2!1sen!2sph!4v1747894934202!5m2!1sen!2sph"
+                                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Guide Map Controls -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#guideLocationCarousel"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="false"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#guideLocationCarousel"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="false"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- end row -->
+        </div> <!-- end container -->
+    </div> <!-- end content-wrapper -->
+</div> <!-- end main-background -->
+
+
+<style>
+    /* Main background container */
+    .main-background {
+        padding-top: 70px;
+        background-image: url('assets/images/home_bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 95vh;
+        position: relative;
+    }
+
+    /* Optional overlay for better content readability */
+    .main-background::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 255, 255, 0.226);
+        z-index: 1;
+    }
+
+    /* Ensure content is above the overlay */
+    .home {
+        position: relative;
+        z-index: 2;
+    }
+
+    /* Enhanced guide map section styling */
+    .guide-map-section {
+        justify-content: center;
+        border-radius: 15px;
+        padding: 2rem;
+    }
+    
+    .badge{
+        border-radius: 20px;
+        font-size: 20px;
+        border: solid 2px;
+        border-color: rgba(78, 148, 71, 0.966)
+    }
+    @media (max-width: 991px) {
+    .col-lg-6.py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 3rem !important;
+    }
+}
+
+    /* Minimal responsive adjustments */
+    @media (max-width: 768px) {
+        .main-background {
+            background-attachment: scroll;
+            min-height: auto;
+        }
+        
+        .hero-section {
+            height: auto;
+        }
+
+        .hero-section>div {
+            padding-top: 60px !important;
+        }
+
+        .cta-mobile {
+            padding: 8px !important;
+            max-width: 140px;
+        }
+
+        .cta-mobile h6 {
+            font-size: 0.75rem !important;
+            margin-bottom: 0 !important;
+        }
+
+        .guide-map-section {
+            background: rgba(255, 255, 255, 0.98);
+            margin: 10px;
+            border-radius: 10px;
+            padding: 1.5rem;
+        }
+
+        .col-lg-6.py-5 {
+        padding-top: 1rem !important;
+        padding-bottom: 2rem !important;
+    }
+    }
+
+    @media (max-width: 576px) {
+        .hero-section {
+            height: 500px;
+        }
+
+        .hero-section>div {
+            padding-top: 50px !important;
+        }
+
+        .cta-mobile {
+            padding: 6px !important;
+            max-width: 120px;
+        }
+
+        .cta-mobile h6 {
+            font-size: 0.7rem !important;
+        }
+
+        .guide-map-section {
+            padding: 1rem;
+        }
+
+        .col-lg-6.py-5 {
+        padding-top: 0.5rem !important;
+        padding-bottom: 1.5rem !important;
+    }
+    }
+</style>

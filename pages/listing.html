@@ -1,0 +1,56 @@
+
+<div class="background">
+<div class="listing container-fluid">
+    <div class="row mb-4">
+        <div class="col-12 text-center">
+            <h1 class="badge bg-success text-center fw-bold my-2">Our Properties</h1>
+            <p class="lead fw-semibold">Explore all available Vicmar Homes Properties</p>
+        </div>
+    </div>
+
+    <!-- Property Cards Section -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div id="property-cards" class="row row-cols-1 row-cols-md-4 g-4">
+                <!-- Property cards will be displayed here -->
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<style>
+    .background{
+        background-image: url('/assets/images/bg-listing.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 125vh;
+        position: relative;
+    }
+    .background::before{
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(158, 158, 158, 0.5);
+        z-index: 1;
+    }
+    .listing{
+        padding: 50px;
+        position: relative;
+        z-index: 2;
+    }
+    .lead{
+        color: rgb(254, 255, 253);
+    }
+    .badge{
+        border-radius: 20px;
+        font-size: 20px;
+        border: solid 2px;
+        border-color: rgba(78, 148, 71, 0.966)
+    }
+
+</style>

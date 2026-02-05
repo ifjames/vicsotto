@@ -1,0 +1,145 @@
+<div class="details-background">
+<!-- Main Content -->
+<div class="details container-fluid py-4">
+    <div class="row mb-3">
+        <div class="col-12">
+            <a href="javascript:void(0);" onclick="goBackToPreviousPage()" class="btn btn-success fw-semibold">
+                <i class="fas fa-arrow-left me-2"></i>Go Back
+            </a>
+        </div>
+    </div>
+
+    <div class="text-center mb-2">
+        <span class="badge bg-success rounded-pill px-4 py-2 fs-6">Details Tab</span>
+    </div>
+
+    <h1 class="text-center fw-bold mb-3">House Features</h1>
+
+    <!-- Property Overview -->
+    <div class="row">
+        <div class="main-image col-md-6">
+            <img id="property-main-image" src="" alt="" class="img-fluid rounded">
+        </div>
+        <div class="details-content col-md-6">
+            <div class="bg-light p-4 rounded">
+                <h2 id="property-name"></h2>
+                <div class="d-flex">
+                    <div class="bg-success" style="width: 5px; margin-right: 15px;"></div>
+                    <div class="w-100">
+                        <div id="property-price" class="price fs-4 fw-bold text-success mb-3"></div>
+                        <div>
+                            <p class="mb-1">LOT AREA: <span id="property-lot-area"></span></p>
+                            <p class="mb-1">FLOOR AREA: <span id="property-floor-area"></span></p>
+                            <div id="property-bedrooms"></div>
+                            <div id="property-familyarea"></div>
+                            <div id="property-loft"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 360 View Section -->
+    <div class="360-img mt-5">
+        <h2 class="text-light">360° Property View</h2>
+        <div class="row mt-3">
+            <div class="col-12">
+                <div id="panorama" style="width: 100%; height: 500px;"></div>
+                <div class="text-center mt-2">
+                    <p class="text-muted"><i class="fas fa-info-circle"></i> Click and drag to look around, or use the navigation controls</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interior Design Section -->
+    <div class="mt-4">
+        <h2 class="int-image text-light">Interior Design</h2>
+        <div id="property-interior-images" class="row g-3 mt-2">
+            <!-- Interior images will be populated dynamically -->
+        </div>
+    </div>
+
+    <!-- Floor Plan Section -->
+    <div class="floor-plan mt-5">
+        <h2 class="text-light">Floor Plan</h2>
+        <div class="row mt-3">
+            <!-- Ground Floor -->
+            <div class="col-md-6 mb-4">
+                <div class="row">
+                    <div class="col-md-7">
+                        <img id="ground-floor-image" src="" alt="Ground Floor Plan" class="img-fluid rounded mb-3" style="height: 500px; object-fit: cover;"
+                            onerror="this.src='https://placehold.co/600x400?text=Floor+Plan+Not+Found'; this.onerror=null;">
+                    </div>
+                    <div class="col-md-5">
+                        <h3 class="text-light fw-semibold mb-3">Ground Floor</h3>
+                        <div class="gf-content bg-light p-3 rounded">
+                            <table class="table table-borderless">
+                                <tbody id="ground-floor-areas">
+                                    <tr>
+                                        <td>Area</td>
+                                        <td>SQM</td>
+                                    </tr>
+                                    <!-- Ground floor areas will be populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Floor (conditionally rendered) -->
+            <div class="col-md-6 mb-4" id="second-floor-section">
+                <div class="row">
+                    <div class="col-md-7">
+                        <img id="second-floor-image" src="" alt="Second Floor Plan" class="img-fluid rounded mb-3" style="height: 500px; object-fit: cover;"
+                            onerror="this.src='https://placehold.co/600x400?text=Floor+Plan+Not+Found'; this.onerror=null;">
+                    </div>
+                    <div class="col-md-5">
+                        <h3 class="text-light fw-semibold mb-3">Second Floor</h3>
+                        <div class="sf-content bg-light p-3 rounded">
+                            <table class="table table-borderless">
+                                <tbody id="second-floor-areas">
+                                    <tr>
+                                        <td>Area</td>
+                                        <td>SQM</td>
+                                    </tr>
+                                    <!-- Second floor areas will be populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<style>
+    .details-background{
+    background-image: url('/assets/images/bg-details.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 170vh;
+    position: relative;
+    }
+    .details-background::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(158, 158, 158, 0.5);
+    z-index: 1;
+    }
+    .details{
+    padding-left: 150px;
+    padding-right: 150px;
+    position: relative;
+    z-index: 2;
+}
+</style>
